@@ -1,0 +1,22 @@
+{
+  "name": "rootsher-plugins",
+  "description": "Claude Code plugins by rootsher.",
+  "owner": {
+    "name": "rootsher",
+    "url": "https://github.com/rootsher"
+  },
+  "plugins": [
+    {
+      "name": "ai-sdlc",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/rootsher/ai-sdlc-plugin.git",
+        "path": "plugins/ai-sdlc"
+      },
+      "description": "Turns a GitHub issue into a spec-driven, gated, reviewed pull request.",
+      "homepage": "https://github.com/rootsher/ai-sdlc-plugin",
+      "category": "sdlc",
+      "tags": ["sdlc", "spec-kit", "subagents", "approval-gate"]
+    }
+  ]
+}
